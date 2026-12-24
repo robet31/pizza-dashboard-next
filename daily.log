@@ -1,1 +1,1 @@
-fix: patch memory leak on long process - 2026-12-22
+perf: optimize database query execution - 2026-12-24
